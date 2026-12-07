@@ -9,7 +9,7 @@ import { GitHubIcon } from "./github-icon";
 
 export const metadata: Metadata = { title: "Help" };
 
-const GITHUB_URL = "https://github.com/SamuelRLanders/Habitat-Signup-System";
+const GITHUB_URL = "https://github.com/Purdue-Habitat/Habitat-Signup-System";
 
 // CONTEXT.md to give an AI assistant, and the app's code on GitHub. Every
 // admin can open it.
