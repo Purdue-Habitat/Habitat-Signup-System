@@ -29,6 +29,10 @@ export default function Error({
             Go to the home page
           </Link>
         </div>
+        <p className="text-sm text-muted-foreground">
+          If you are an admin, you may need to unpause the Supabase
+          database&mdash;see guides in the Google Drive for details.
+        </p>
         {error.digest && (
           <p className="text-xs text-muted-foreground">Reference: {error.digest}</p>
         )}
